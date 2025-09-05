@@ -33,8 +33,7 @@
 ---
 
 ## 🌐 Onde me encontrar
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat)](https://www.linkedin.com/in/matheus-fms/)  
-[![Portfolio](https://img.shields.io/badge/-Portfólio-000000?logo=vercel&logoColor=white&style=flat)](https://SEUPORTFOLIO.com)  
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=flat)](https://www.linkedin.com/in/matheus-fms/)    
 [![Email](https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=white&style=flat)](mailto:matheus.felipe_medeiros@outlook.com)
 
 ---
